@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VedShastra - Products & Services</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3 text-danger" href="#">
+                <img src="ved_shastra.webp" alt="AstroGuide Logo" class="me-2" style="height: 40px;">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="past_reports.html">Reports list</a></li>
+                    <li class="nav-item"><a class="nav-link" href="product_listing.html">Product List</a></li>
+                    <li class="nav-item"><a class="nav-link" href="my_profile.html">My Profile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="profile.html">Profile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="checkout.html">Checkout</a></li>
+                    <li class="nav-item"><a class="nav-link" href="appointment.html">Appointment</a></li>
+                    <li class="nav-item mx-2">
+                        <button id="themeToggle" class="btn btn-sm btn-outline-secondary rounded-circle p-0" style="width: 32px; height: 32px;">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <a class="btn btn-outline-danger btn-sm px-3" href="index.html">Log Out</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mt-5 pt-5">
+        <h1 class="fw-bold mb-4">Astrology Products & Services</h1>
+        
+        <div class="row">
+            <!-- Left Column - Product Listing -->
+            <div class="col-lg-8 mb-4">
+                <div class="card border-0 shadow rounded-4 h-100">
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <h2 class="fw-bold mb-0">Available Products</h2>
+                            <div class="search-box">
+                                <div class="input-group">
+                                    <input type="text" class="form-control" placeholder="Search products...">
+                                    <button class="btn btn-danger" type="button">
+                                        <i class="fas fa-search"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="product-list">
+                            <!-- Products will be dynamically loaded here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right Column - Selected Products -->
+            <div class="col-lg-4">
+                <div class="card border-0 shadow rounded-4 h-100">
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <h2 class="fw-bold mb-0">Your Selections</h2>
+                            <span class="badge bg-danger rounded-pill cart-count">0</span>
+                        </div>
+                        
+                        <div class="selected-products">
+                            <div class="empty-state text-center py-5">
+                                <i class="fas fa-shopping-cart fa-3x text-muted mb-3"></i>
+                                <p class="text-muted">No products selected yet</p>
+                            </div>
+                            
+                            <div class="selected-products-list" style="display: none;"></div>
+                        </div>
+                        
+                        <div class="checkout-summary mt-4" style="display: none;">
+                            <hr>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="fw-bold">Subtotal:</span>
+                                <span class="subtotal-amount">₹ 0</span>
+                            </div>
+                            <div class="d-flex justify-content-between mb-3">
+                                <span class="fw-bold">Total:</span>
+                                <span class="total-amount text-danger fw-bold">₹ 0</span>
+                            </div>
+                            <button class="btn btn-danger w-100">Proceed to Checkout</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-dark text-white py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <!-- Contact Info -->
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-danger mb-4">Contact Us</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="fas fa-phone-alt me-2 text-danger"></i>
+                            <a href="tel:+911234567890" class="text-white text-decoration-none">+91 1234567890</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-envelope me-2 text-danger"></i>
+                            <a href="mailto:support@astroguide.com" class="text-white text-decoration-none">support@astroguide.com</a>
+                        </li>
+                        <li class="mt-4">
+                            <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-2 mb-4">
+                    <h5 class="text-danger mb-4">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Services</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Astrologers</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Reports</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal Links -->
+                <div class="col-md-3 mb-4">
+                    <h5 class="text-danger mb-4">Legal</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Terms & Conditions</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Refund Policy</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Disclaimer</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="col-md-3 mb-4">
+                    <h5 class="text-danger mb-4">Newsletter</h5>
+                    <p>Subscribe to get astrological updates and offers</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" placeholder="Your Email">
+                        <button class="btn btn-danger" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-4 bg-secondary">
+
+            <!-- Disclaimer -->
+            <div class="row">
+                <div class="col-12 mb-3">
+                    <p class="small text-muted" style="color:#fff !important;">
+                        <strong>Disclaimer:</strong> VedShastra provides astrological services for entertainment purposes only. 
+                        Our services are not a substitute for professional, medical, legal, or financial advice. 
+                        Results may vary, and we make no guarantees about the accuracy of interpretations.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="small text-muted mb-0" style="color:#fff !important;">
+                        &copy; 2024 VedShastra. All Rights Reserved. 
+                        <span class="mx-2">|</span> 
+                        Designed with <i class="fas fa-heart text-danger"></i> in India
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Cart Button -->
+    <div class="floating-cart">
+        <button class="btn btn-danger rounded-circle shadow-lg" id="cartButton">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-white text-danger">0</span>
+        </button>
+    </div>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="main.js"></script>
+</body>
+</html>
